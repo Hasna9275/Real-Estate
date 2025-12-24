@@ -1,0 +1,56 @@
+/* Wrapper */
+.contact-wrapper {
+  margin-top: 16px;
+}
+
+/* Container */
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Text */
+.contact-text {
+  font-size: 16px;
+  color: #1f2937;
+}
+
+.contact-username {
+  font-weight: 600;
+}
+
+.contact-listing {
+  font-weight: 500;
+}
+
+/* Textarea */
+.contact-textarea {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  padding: 12px;
+  border-radius: 8px;
+  resize: none;
+  font-size: 14px;
+}
+
+.contact-textarea:focus {
+  outline: none;
+  border-color: #64748b;
+}
+
+/* Button */
+.contact-button {
+  background-color: #334155;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-button:hover {
+  opacity: 0.95;
+}

@@ -1,0 +1,122 @@
+/* Page */
+.listing-page {
+  width: 100%;
+}
+
+/* Loading & Error */
+.listing-loading,
+.listing-error {
+  text-align: center;
+  margin: 28px 0;
+  font-size: 24px;
+}
+
+.listing-error {
+  color: #b91c1c;
+}
+
+/* Slider */
+.listing-slider-image {
+  height: 1000PX;
+  
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Container */
+.listing-container {
+  padding: 12px;
+  max-width: 900px;
+  margin: 28px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Title */
+.listing-title {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+/* Address */
+.listing-address {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #475569;
+  margin-top: 8px;
+}
+
+.address-icon {
+  color: #15803d;
+}
+
+/* Badges */
+.listing-badges {
+  display: flex;
+  gap: 16px;
+}
+
+.badge {
+  max-width: 200px;
+  width: 100%;
+  text-align: center;
+  padding: 4px;
+  color: white;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.badge.green {
+  background-color: #14532d;
+}
+
+.badge.red {
+  background-color: #7f1d1d;
+}
+
+/* Description */
+.listing-description {
+  color: #1f2937;
+}
+
+.listing-description span {
+  font-weight: 600;
+  color: black;
+}
+
+/* Features */
+.listing-features {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: #166534;
+  font-size: 18px;
+  font-weight: 600;
+  list-style: none;
+  padding: 0;
+}
+
+.listing-features li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+/* Button */
+.contact-btn {
+  background-color: #334155;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  opacity: 0.95;
+}

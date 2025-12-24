@@ -1,0 +1,161 @@
+/* Wrapper */
+.create-wrapper {
+  max-width: 1100px;
+  margin: auto;
+  padding: 32px 16px;
+}
+
+/* Title */
+.create-title {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 32px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Form */
+.create-form {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .create-form {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Left / Right */
+.form-left,
+.form-right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background-color: #e6e9ee;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #64748b;
+}
+
+.textarea {
+  height: 112px;
+  resize: none;
+}
+
+/* Checkboxes */
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+/* Numbers */
+.number-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  gap: 16px 32px;
+}
+
+/* Upload */
+.upload-box {
+  border: 2px dashed #9ca3af;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.upload-btn {
+  margin-top: 8px;
+  padding: 6px 16px;
+  border: 1px solid #22c55e;
+  background: transparent;
+  color: #16a34a;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.upload-btn:hover {
+  background: #f0fdf4;
+}
+
+/* Images */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.image-wrapper {
+  position: relative;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 128px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.delete-btn {
+  /* position: absolute; */
+  top: 6px;
+  right: 6px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Submit */
+.submit-btn {
+  width: 100%;
+  background: #1e293b;
+  color: white;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Errors */
+.error-text {
+  color: #dc2626;
+  font-size: 14px;
+}

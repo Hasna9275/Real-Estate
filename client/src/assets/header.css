@@ -1,0 +1,161 @@
+/* ================= HEADER ================= */
+.header {
+  background-color: #dfe3e9; /* slate-300 */
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6px 12px; /* smaller height */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ================= LOGO ================= */
+.logo {
+  font-weight: bold;
+  font-size: 50px; /* smaller logo */
+  display: flex;
+  gap: 2px;
+  text-decoration: none;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.logo-light {
+  color: #64748b;
+}
+
+.logo-dark {
+  color: #334155;
+}
+
+/* ================= SEARCH ================= */
+.search-form {
+  background-color: #f1f5f9;
+  padding: 4px 8px;
+  border-radius: 10px;
+  display: flex;
+  border: none;
+  align-items: center;
+  
+}
+
+/* Input field */
+.search-input {
+  border:none;
+  
+  
+  outline: none;
+  height: 28px;
+  font-size: 14px;
+  width: 100px; /* Makes input responsive */
+   /* Prevents overflow in flex container */
+}
+
+/* Button */
+.search-button {
+
+  background: none;
+ border:none;
+  padding: 0;
+  height: 28px;
+  width: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  line-height: 0; /* Removes extra space around icon */
+}
+
+/* Icon */
+.search-icon {
+  font-size: 16px;
+  color: #475569;
+}
+
+/* Desktop width */
+@media (min-width: 200px) {
+  .search-form {
+    width: 200px; /* Control form width instead of input */
+  }
+  
+  .search-input {
+    width: 100%;
+  }
+}
+
+/* Optional: Focus styles for better UX */
+.search-input:focus {
+  background-color: transparent;
+}
+
+.search-button:hover .search-icon {
+  color: #334155; /* Darker color on hover */
+}
+
+/* Optional: Transition for smooth hover effect */
+.search-icon {
+  transition: color 0.2s ease;
+}
+
+/* ================= NAV ================= */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: #334155;
+  font-size: 20px;
+}
+
+.nav-item a:hover {
+  text-decoration: none;
+}
+
+/* ================= PROFILE ================= */
+.avatar,
+.avatar-letter {
+  width: 50px;
+  height: 50px;
+  border-radius: 70%;
+}
+
+.avatar {
+  object-fit: cover;
+}
+
+.avatar-letter {
+  background-color: #0b8839;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight:semi bold;
+  font-size:25px;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 640px) {
+  .nav-item {
+    display: none;
+  }
+
+  .search-input {
+    width: 50px;
+  }
+}
+
+.sign-in{
+  text-decoration:none;
+}

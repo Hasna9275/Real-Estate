@@ -1,0 +1,19 @@
+.about-container {
+  padding: 5rem 1rem; /* py-20 px-4 */
+  max-width: 72rem;   /* max-w-6xl */
+  margin: 0 auto;     /* mx-auto */
+}
+
+.about-title {
+  font-size: 1.875rem; /* text-3xl */
+  font-weight: 900;    /* font-bold */
+  margin-bottom: 1rem; /* mb-4 */
+  color: #1e293b;      /* slate-800 */
+}
+
+.about-text {
+  margin-bottom: 1rem; /* mb-4 */
+  color: #334155;      /* slate-700 */
+  line-height: 1.7;
+  font-size: larger;
+}

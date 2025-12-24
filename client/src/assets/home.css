@@ -1,0 +1,123 @@
+/* ================= HERO SECTION ================= */
+
+.home-container1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem ;
+}
+
+.home-container {
+  flex: 1;
+}
+
+.home-heading {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.2;
+}
+
+.home-heading-light {
+  color: #64748b;
+}
+
+.home-description {
+  margin-top: 1.2rem;
+  font-size: 1.1rem;
+  color: #475569;
+  max-width: 520px;
+}
+
+.home-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  font-size: large;
+  font-weight: 600;
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.home-link:hover {
+  text-decoration: underline;
+}
+
+/* Right Image */
+.home-container2 {
+  flex: 1;
+  height: 450px;
+  width:700px;
+  background-image: url("http://localhost:3000/uploads/Real Estate Agency.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 18px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home-container1 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-container2 {
+    width: 100%;
+    height: 500px;
+  }
+}
+
+/* ================= SWIPER ================= */
+
+/* .home-swiper {
+  margin: 2rem auto;
+  max-width: 1000px;
+}
+
+.listing-slide {
+  height: 400px;
+  width:100%;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+} */
+
+/* ================= LISTINGS ================= */
+
+.home-listings-container {
+  max-width: 72rem;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.listing-header {
+  margin-bottom: 1rem;
+}
+
+.listing-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.listing-link {
+  font-size: 0.9rem;
+  color: #099558;
+  text-decoration: none;
+}
+
+.listing-link:hover {
+  text-decoration: underline;
+}
+
+.listing-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
